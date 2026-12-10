@@ -9,7 +9,7 @@
     <atom:link href="https://buddyh68.github.io/sermons-feed/sermons_feed.rss" rel="self" type="application/rss+xml" />
     <link>https://www.clce.org/sermons</link>
     <pubDate>Thu, 12 June 2025 15:56:12 CDT</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 15:42:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:50:49 +0000</lastBuildDate>
     <description>Weekly sermon audio</description>
     <language>en-us</language>
     <itunes:explicit>false</itunes:explicit>
@@ -30,9 +30,10 @@
         <guid>https://www.clce.org/posts/sermons/second-sunday-in-advent?month=12&amp;year=2026</guid>
         <author>dan@clce.org (Daniel Hoppmann)</author>
         <description>&lt;p&gt;Mark 1:1-8&lt;br/&gt;Second Sunday in Advent&lt;br/&gt;December 6, 2026&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/assets/attachments/588256&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
-&lt;audio controls=&quot;controls&quot; src=&quot;/assets/audio_files/588257&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
-      </item>
+&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/588256&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
+&lt;audio controls=&quot;controls&quot; src=&quot;https://www.clce.org/assets/audio_files/588257&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
+          <enclosure url="https://www.clce.org/assets/audio_files/588257" length="4331272" type="audio/mpeg"/>
+    </item>
     <item>
         <title>Advent I Midweek</title>
         <link>https://www.clce.org/posts/sermons/advent-i-midweek?month=12&amp;year=2026</link>
@@ -40,9 +41,10 @@
         <guid>https://www.clce.org/posts/sermons/advent-i-midweek?month=12&amp;year=2026</guid>
         <author>dan@clce.org (Daniel Hoppmann)</author>
         <description>&lt;p&gt;“Be Near Me, Lord Jesus”&lt;br/&gt;Galatians 4:4&lt;br/&gt;Advent I Midweek&lt;br/&gt;December 2, 2026&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/assets/attachments/587636&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
-&lt;audio controls=&quot;controls&quot; src=&quot;/assets/audio_files/587637&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
-      </item>
+&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/587636&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
+&lt;audio controls=&quot;controls&quot; src=&quot;https://www.clce.org/assets/audio_files/587637&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
+          <enclosure url="https://www.clce.org/assets/audio_files/587637" length="4628684" type="audio/mpeg"/>
+    </item>
     <item>
         <title>First Sunday in Advent</title>
         <link>https://www.clce.org/posts/sermons/first-sunday-in-advent?month=12&amp;year=2026</link>
@@ -50,9 +52,10 @@
         <guid>https://www.clce.org/posts/sermons/first-sunday-in-advent?month=12&amp;year=2026</guid>
         <author>dan@clce.org (Daniel Hoppmann)</author>
         <description>&lt;p&gt;Mark 11:1-10&lt;br/&gt;First Sunday in Advent&lt;br/&gt;November 29, 2026&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/assets/attachments/587012&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
-&lt;audio controls=&quot;controls&quot; src=&quot;/assets/audio_files/587013&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
-      </item>
+&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/587012&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
+&lt;audio controls=&quot;controls&quot; src=&quot;https://www.clce.org/assets/audio_files/587013&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
+          <enclosure url="https://www.clce.org/assets/audio_files/587013" length="3889195" type="audio/mpeg"/>
+    </item>
     <item>
         <title>Thanksgiving Eve</title>
         <link>https://www.clce.org/posts/sermons/thanksgiving-eve?month=12&amp;year=2026</link>
@@ -60,9 +63,10 @@
         <guid>https://www.clce.org/posts/sermons/thanksgiving-eve?month=12&amp;year=2026</guid>
         <author>dan@clce.org (Daniel Hoppmann)</author>
         <description>&lt;p&gt;Psalm 103:2&lt;br/&gt;Thanksgiving Eve&lt;br/&gt;November 25, 2026&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/assets/attachments/587000&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
-&lt;audio controls=&quot;controls&quot; src=&quot;/assets/audio_files/587003&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
-      </item>
+&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/587000&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
+&lt;audio controls=&quot;controls&quot; src=&quot;https://www.clce.org/assets/audio_files/587003&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
+          <enclosure url="https://www.clce.org/assets/audio_files/587003" length="4183595" type="audio/mpeg"/>
+    </item>
     <item>
         <title>Sunday of the Fulfillment</title>
         <link>https://www.clce.org/posts/sermons/sunday-of-the-fulfillment?month=11&amp;year=2026</link>
@@ -70,7 +74,7 @@
         <guid>https://www.clce.org/posts/sermons/sunday-of-the-fulfillment?month=11&amp;year=2026</guid>
         <author>dan@clce.org (Daniel Hoppmann)</author>
         <description>&lt;p&gt;Matthew 25:31-46&lt;br/&gt;Sunday of the Fulfillment&lt;br/&gt;November 22, 2026&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/assets/attachments/585982&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/585982&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
 &lt;audio controls=&quot;controls&quot; src=&quot;https://clce.360unite.com/assets/audio_files/585972&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
       </item>
     <item>
@@ -80,9 +84,10 @@
         <guid>https://www.clce.org/posts/sermons/twenty-fifth-sunday-after-pentecost?month=11&amp;year=2026</guid>
         <author>dan@clce.org (Daniel Hoppmann)</author>
         <description>&lt;p&gt;Matthew 25:14-30&lt;br/&gt;Twenty-Fifth Sunday after Pentecost&lt;br/&gt;November 15, 2026&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/assets/attachments/584989&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
-&lt;audio controls=&quot;controls&quot; alt=&quot;&quot; src=&quot;/assets/audio_files/584990&quot;&gt; &lt;/audio&gt;</description>
-      </item>
+&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/584989&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
+&lt;audio controls=&quot;controls&quot; alt=&quot;&quot; src=&quot;https://www.clce.org/assets/audio_files/584990&quot;&gt; &lt;/audio&gt;</description>
+          <enclosure url="https://www.clce.org/assets/audio_files/584990" length="4776048" type="audio/mpeg"/>
+    </item>
     <item>
         <title>Twenty-Fourth Sunday after Pentecost</title>
         <link>https://www.clce.org/posts/sermons/twenty-fourth-sunday-after-pentecost?month=11&amp;year=2026</link>
@@ -90,9 +95,10 @@
         <guid>https://www.clce.org/posts/sermons/twenty-fourth-sunday-after-pentecost?month=11&amp;year=2026</guid>
         <author>dan@clce.org (Daniel Hoppmann)</author>
         <description>&lt;p&gt;Matthew 25:1-13&lt;br/&gt;Twenty-Fourth Sunday after Pentecost&lt;br/&gt;November 8, 2026&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/assets/attachments/584149&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
-&lt;audio controls=&quot;controls&quot; alt=&quot;&quot; src=&quot;/assets/audio_files/584150&quot;&gt; &lt;/audio&gt;</description>
-      </item>
+&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/584149&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
+&lt;audio controls=&quot;controls&quot; alt=&quot;&quot; src=&quot;https://www.clce.org/assets/audio_files/584150&quot;&gt; &lt;/audio&gt;</description>
+          <enclosure url="https://www.clce.org/assets/audio_files/584150" length="4703824" type="audio/mpeg"/>
+    </item>
 
   </channel>
 </rss>
