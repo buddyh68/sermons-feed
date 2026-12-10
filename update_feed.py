@@ -3,6 +3,8 @@
 
 Keeps your existing channel header (title, artwork, categories, etc.), swaps in
 the newest items, and only touches lastBuildDate when the episode list changes.
+Items that have no <enclosure> get one built from the audio link in the
+description, and relative /assets/ links are made absolute.
 Standard library only.
 """
 import re
@@ -13,17 +15,52 @@ from email.utils import format_datetime, parsedate_to_datetime
 
 SOURCE_URL = "https://www.clce.org/sermons.rss?id=sermons"
 SELF_URL = "https://buddyh68.github.io/sermons-feed/sermons_feed.rss"
+BASE_URL = "https://www.clce.org"
 FEED_FILE = "sermons_feed.rss"
 MAX_ITEMS = 10
+UA = "sermons-feed-updater/1.0"
 
 ITEM_RE = re.compile(r"<item>.*?</item>", re.S)
 PUBDATE_RE = re.compile(r"<pubDate>(.*?)</pubDate>", re.S)
+# Matches src="/assets/audio_files/123" whether the quotes are plain or &quot;
+AUDIO_RE = re.compile(r'src=(?:&quot;|")(/assets/audio_files/\d+)(?:&quot;|")')
 
 
 def fetch(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "sermons-feed-updater/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=30) as resp:
         return resp.read().decode("utf-8")
+
+
+def probe(url: str):
+    """Return (content_length, content_type) from a HEAD request, with safe defaults."""
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            length = resp.headers.get("Content-Length") or "0"
+            ctype = (resp.headers.get("Content-Type") or "audio/mpeg").split(";")[0].strip()
+            return length, ctype
+    except Exception as exc:
+        print(f"HEAD failed for {url}: {exc}")
+        return "0", "audio/mpeg"
+
+
+def add_enclosure(item: str) -> str:
+    if "<enclosure" in item:
+        return item
+    m = AUDIO_RE.search(item)
+    if not m:
+        return item
+    url = BASE_URL + m.group(1)
+    length, ctype = probe(url)
+    if not ctype.startswith("audio"):
+        ctype = "audio/mpeg"
+    enclosure = f'<enclosure url="{url}" length="{length}" type="{ctype}"/>'
+    return item.replace("</item>", f"    {enclosure}\n    </item>")
+
+
+def absolutize(item: str) -> str:
+    return item.replace("&quot;/assets/", f"&quot;{BASE_URL}/assets/")
 
 
 def item_date(item: str) -> datetime:
@@ -42,7 +79,7 @@ def main() -> None:
 
     # Newest first, keep the last MAX_ITEMS.
     items.sort(key=item_date, reverse=True)
-    items = items[:MAX_ITEMS]
+    items = [absolutize(add_enclosure(i)) for i in items[:MAX_ITEMS]]
 
     with open(FEED_FILE, encoding="utf-8") as f:
         current = f.read()
@@ -61,8 +98,12 @@ def main() -> None:
         return
 
     now = format_datetime(datetime.now(timezone.utc))
-    head = re.sub(r"<lastBuildDate>.*?</lastBuildDate>",
-                  f"<lastBuildDate>{now}</lastBuildDate>", head, flags=re.S)
+    if "<lastBuildDate>" in head:
+        head = re.sub(r"<lastBuildDate>.*?</lastBuildDate>",
+                      f"<lastBuildDate>{now}</lastBuildDate>", head, flags=re.S)
+    else:
+        head = head.replace("<description>",
+                            f"<lastBuildDate>{now}</lastBuildDate>\n    <description>", 1)
     head = re.sub(r'(<atom:link href=")[^"]*(")', rf"\g<1>{SELF_URL}\g<2>", head, count=1)
 
     with open(FEED_FILE, "w", encoding="utf-8") as f:
