@@ -9,7 +9,7 @@
     <atom:link href="https://buddyh68.github.io/sermons-feed/sermons_feed.rss" rel="self" type="application/rss+xml" />
     <link>https://www.clce.org/sermons</link>
     <pubDate>Thu, 12 June 2025 15:56:12 CDT</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 16:50:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:21:44 +0000</lastBuildDate>
     <description>Weekly sermon audio</description>
     <language>en-us</language>
     <itunes:explicit>false</itunes:explicit>
@@ -23,6 +23,17 @@
        <link>https://www.clce.org/sermons</link>
     </image>
     <generator>Church360º Unite</generator>
+    <item>
+        <title>Advent II Midweek</title>
+        <link>https://www.clce.org/posts/sermons/advent-ii-midweek?month=12&amp;year=2026</link>
+        <pubDate>Thu, 10 Dec 2026 14:17:30 -0600</pubDate>
+        <guid>https://www.clce.org/posts/sermons/advent-ii-midweek?month=12&amp;year=2026</guid>
+        <author>dan@clce.org (Daniel Hoppmann)</author>
+        <description>&lt;p&gt;“Be Near Me, Lord Jesus”&lt;br/&gt;Isaiah 61:1-11; Ephesians 5:21-33&lt;br/&gt;Advent II Midweek&lt;br/&gt;December 9, 2026&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/588714&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
+&lt;audio controls=&quot;controls&quot; src=&quot;https://www.clce.org/assets/audio_files/588715&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
+          <enclosure url="https://www.clce.org/assets/audio_files/588715" length="4304536" type="audio/mpeg"/>
+    </item>
     <item>
         <title>Second Sunday in Advent</title>
         <link>https://www.clce.org/posts/sermons/second-sunday-in-advent?month=12&amp;year=2026</link>
@@ -87,17 +98,6 @@
 &lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/584989&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
 &lt;audio controls=&quot;controls&quot; alt=&quot;&quot; src=&quot;https://www.clce.org/assets/audio_files/584990&quot;&gt; &lt;/audio&gt;</description>
           <enclosure url="https://www.clce.org/assets/audio_files/584990" length="4776048" type="audio/mpeg"/>
-    </item>
-    <item>
-        <title>Twenty-Fourth Sunday after Pentecost</title>
-        <link>https://www.clce.org/posts/sermons/twenty-fourth-sunday-after-pentecost?month=11&amp;year=2026</link>
-        <pubDate>Tue, 10 Nov 2026 09:53:51 -0600</pubDate>
-        <guid>https://www.clce.org/posts/sermons/twenty-fourth-sunday-after-pentecost?month=11&amp;year=2026</guid>
-        <author>dan@clce.org (Daniel Hoppmann)</author>
-        <description>&lt;p&gt;Matthew 25:1-13&lt;br/&gt;Twenty-Fourth Sunday after Pentecost&lt;br/&gt;November 8, 2026&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/584149&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
-&lt;audio controls=&quot;controls&quot; alt=&quot;&quot; src=&quot;https://www.clce.org/assets/audio_files/584150&quot;&gt; &lt;/audio&gt;</description>
-          <enclosure url="https://www.clce.org/assets/audio_files/584150" length="4703824" type="audio/mpeg"/>
     </item>
 
   </channel>
