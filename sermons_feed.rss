@@ -9,7 +9,7 @@
     <atom:link href="https://buddyh68.github.io/sermons-feed/sermons_feed.rss" rel="self" type="application/rss+xml" />
     <link>https://www.clce.org/sermons</link>
     <pubDate>Thu, 12 June 2025 15:56:12 CDT</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 18:32:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:45:58 +0000</lastBuildDate>
     <description>Weekly sermon audio</description>
     <language>en-us</language>
     <itunes:explicit>false</itunes:explicit>
@@ -23,6 +23,17 @@
        <link>https://www.clce.org/sermons</link>
     </image>
     <generator>Church360º Unite</generator>
+    <item>
+        <title>Fourth Sunday in Advent</title>
+        <link>https://www.clce.org/posts/sermons/fourth-sunday-in-advent?month=12&amp;year=2026</link>
+        <pubDate>Tue, 22 Dec 2026 14:18:42 -0600</pubDate>
+        <guid>https://www.clce.org/posts/sermons/fourth-sunday-in-advent?month=12&amp;year=2026</guid>
+        <author>dan@clce.org (Daniel Hoppmann)</author>
+        <description>&lt;p&gt;Luke 1:26-38&lt;br/&gt;Fourth Sunday in Advent&lt;br/&gt;December 20, 2026&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/590212&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
+&lt;audio controls=&quot;controls&quot; src=&quot;https://www.clce.org/assets/audio_files/590213&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
+          <enclosure url="https://www.clce.org/assets/audio_files/590213" length="4688013" type="audio/mpeg"/>
+    </item>
     <item>
         <title>Advent III Midweek</title>
         <link>https://www.clce.org/posts/sermons/advent-iii-midweek?month=12&amp;year=2026</link>
@@ -88,17 +99,6 @@
 &lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/587012&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
 &lt;audio controls=&quot;controls&quot; src=&quot;https://www.clce.org/assets/audio_files/587013&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
           <enclosure url="https://www.clce.org/assets/audio_files/587013" length="3889195" type="audio/mpeg"/>
-    </item>
-    <item>
-        <title>Thanksgiving Eve</title>
-        <link>https://www.clce.org/posts/sermons/thanksgiving-eve?month=12&amp;year=2026</link>
-        <pubDate>Tue, 01 Dec 2026 10:17:53 -0600</pubDate>
-        <guid>https://www.clce.org/posts/sermons/thanksgiving-eve?month=12&amp;year=2026</guid>
-        <author>dan@clce.org (Daniel Hoppmann)</author>
-        <description>&lt;p&gt;Psalm 103:2&lt;br/&gt;Thanksgiving Eve&lt;br/&gt;November 25, 2026&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://www.clce.org/assets/attachments/587000&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Text&lt;/a&gt;&lt;/p&gt;
-&lt;audio controls=&quot;controls&quot; src=&quot;https://www.clce.org/assets/audio_files/587003&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;</description>
-          <enclosure url="https://www.clce.org/assets/audio_files/587003" length="4183595" type="audio/mpeg"/>
     </item>
 
   </channel>
