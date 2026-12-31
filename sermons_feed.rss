@@ -9,7 +9,7 @@
     <atom:link href="https://buddyh68.github.io/sermons-feed/sermons_feed.rss" rel="self" type="application/rss+xml" />
     <link>https://www.clce.org/sermons</link>
     <pubDate>Thu, 12 June 2025 15:56:12 CDT</pubDate>
-    <lastBuildDate>Mon, 28 Dec 2026 23:36:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:28:41 +0000</lastBuildDate>
     <description>Weekly sermon audio</description>
     <language>en-us</language>
     <itunes:explicit>false</itunes:explicit>
@@ -46,7 +46,8 @@
 &lt;p&gt;&lt;a href=&quot;javascript:void(0);&quot;&gt;Use Up/Down Arrow keys to increase or decrease volume.&lt;/a&gt;&lt;/p&gt;
 &lt;audio controls=&quot;controls&quot; src=&quot;https://clce.360unite.com/assets/audio_files/590973&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;</description>
-      </item>
+          <enclosure url="https://clce.360unite.com/assets/audio_files/590973" length="4579182" type="audio/mpeg"/>
+    </item>
     <item>
         <title>Christmas Eve</title>
         <link>https://www.clce.org/posts/sermons/christmas-eve?month=12&amp;year=2026</link>
@@ -59,7 +60,8 @@
 &lt;p&gt;&lt;a href=&quot;javascript:void(0);&quot;&gt;Use Up/Down Arrow keys to increase or decrease volume.&lt;/a&gt;&lt;/p&gt;
 &lt;audio controls=&quot;controls&quot; src=&quot;https://clce.360unite.com/assets/audio_files/590971&quot; alt=&quot;&quot;&gt; &lt;/audio&gt;&lt;p&gt; &lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;</description>
-      </item>
+          <enclosure url="https://clce.360unite.com/assets/audio_files/590971" length="4982135" type="audio/mpeg"/>
+    </item>
     <item>
         <title>Fourth Sunday in Advent</title>
         <link>https://www.clce.org/posts/sermons/fourth-sunday-in-advent?month=12&amp;year=2026</link>
