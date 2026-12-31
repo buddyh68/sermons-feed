@@ -23,8 +23,7 @@ UA = "sermons-feed-updater/1.0"
 ITEM_RE = re.compile(r"<item>.*?</item>", re.S)
 PUBDATE_RE = re.compile(r"<pubDate>(.*?)</pubDate>", re.S)
 # Matches src="/assets/audio_files/123" whether the quotes are plain or &quot;
-AUDIO_RE = re.compile(r'src=(?:&quot;|")(/assets/audio_files/\d+)(?:&quot;|")')
-
+AUDIO_RE = re.compile(r'((?:https?://[^\s"&<]+)?/assets/audio_files/\d+)')
 
 def fetch(url: str) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": UA})
