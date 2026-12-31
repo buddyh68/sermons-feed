@@ -50,7 +50,9 @@ def add_enclosure(item: str) -> str:
     m = AUDIO_RE.search(item)
     if not m:
         return item
-    url = BASE_URL + m.group(1)
+    url = m.group(1)
+    if url.startswith("/"):
+        url = BASE_URL + url
     length, ctype = probe(url)
     if not ctype.startswith("audio"):
         ctype = "audio/mpeg"
